@@ -1,0 +1,125 @@
+/* ===== BASIC ===== */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #000;
+  color: #ffffff;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: #000;
+  color: #ffffff;
+  padding: 45px 15px;
+  text-align: center;
+  border-bottom: 1px solid #222;
+}
+
+header h1 {
+  margin: 0;
+  font-weight: 600;
+}
+
+header p {
+  margin-top: 8px;
+  color: #cccccc;
+  font-weight: 300;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+  background-color: #000;
+  text-align: center;
+  border-bottom: 1px solid #222;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 14px 18px;
+  display: inline-block;
+  font-weight: 400;
+}
+
+nav a:hover {
+  background-color: #111;
+  color: #4da6ff;
+}
+
+/* ===== SECTION ===== */
+section {
+  padding: 45px 15px;
+}
+
+.box {
+  background-color: #0f0f0f;
+  max-width: 850px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 10px;
+  border: 1px solid #222;
+  text-align: center;
+}
+
+h2 {
+  color: #ffffff;
+  margin-top: 0;
+  font-weight: 600;
+}
+
+p {
+  color: #dddddd;
+  font-size: 15px;
+}
+
+/* ===== BUTTON ===== */
+.btn {
+  display: inline-block;
+  margin-top: 18px;
+  background-color: #ffffff;
+  color: #000;
+  padding: 10px 24px;
+  text-decoration: none;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.btn:hover {
+  background-color: #4da6ff;
+  color: #fff;
+}
+
+/* ===== SKILLS ===== */
+.skills span {
+  background-color: #000;
+  color: #ffffff;
+  padding: 8px 14px;
+  margin: 6px;
+  display: inline-block;
+  border-radius: 20px;
+  font-size: 13px;
+  border: 1px solid #333;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #000;
+  color: #888;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  border-top: 1px solid #222;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 24px;
+  }
+
+  nav a {
+    display: block;
+    border-bottom: 1px solid #222;
+  }
+}
